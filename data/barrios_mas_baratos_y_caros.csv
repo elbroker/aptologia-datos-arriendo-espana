@@ -1,0 +1,86 @@
+ciudad,barrio,operacion,n,mediana_local,mediana_m2_local,moneda,pais,estudio_url,periodo
+Barcelona (España),Nou Barris,alquiler,33,1400,,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Sant Andreu,alquiler,47,1450,27.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Sants - Montjuïc,alquiler,175,1550,29.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Ciutat Vella,alquiler,752,1650,31.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Horta - Guinardó,alquiler,57,1800,25.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Sant Martí,alquiler,239,1900,36.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Gràcia,alquiler,237,2300,35.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Les Corts,alquiler,66,2665,32.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Eixample,alquiler,754,2835,35.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Barcelona (España),Sarrià - Sant Gervasi,alquiler,250,3400,34.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-barcelona-espana,diciembre de 2026
+Granada (España),Chana,alquiler,45,820,10.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-granada-espana,diciembre de 2026
+Granada (España),Albaicín,alquiler,45,850,15.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-granada-espana,diciembre de 2026
+Granada (España),Zaidín,alquiler,44,863,10.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-granada-espana,diciembre de 2026
+Granada (España),Centro,alquiler,205,900,13.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-granada-espana,diciembre de 2026
+Granada (España),Beiro,alquiler,172,900,10.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-granada-espana,diciembre de 2026
+Granada (España),Genil,alquiler,38,900,10.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-granada-espana,diciembre de 2026
+Granada (España),Norte,alquiler,51,950,10.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-granada-espana,diciembre de 2026
+Granada (España),Ronda,alquiler,168,1075,11.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-granada-espana,diciembre de 2026
+Madrid (España),Villaverde,alquiler,58,1170,25.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Puente de Vallecas,alquiler,117,1200,28.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Latina,alquiler,148,1273,23.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Carabanchel,alquiler,135,1300,25.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),San Blas,alquiler,85,1350,22.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Usera,alquiler,85,1380,28.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Villa de Vallecas,alquiler,50,1400,39.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Fuencarral - El Pardo,alquiler,137,1500,23.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Ciudad Lineal,alquiler,204,1500,25.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Barajas,alquiler,31,1605,21.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Vicálvaro,alquiler,32,1675,,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Tetuán,alquiler,591,1680,29.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Arganzuela,alquiler,354,1688,29.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Moncloa - Aravaca,alquiler,245,1850,27.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Centro,alquiler,2149,1900,34.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Hortaleza,alquiler,166,2000,22.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Retiro,alquiler,295,2220,31.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Chamartín,alquiler,404,2300,33.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Chamberí,alquiler,671,2500,34.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),Barrio de Salamanca,alquiler,835,2695,35.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-madrid-espana,diciembre de 2026
+Málaga (España),Puerto de la Torre - Atabal,alquiler,34,1000,15.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-malaga-espana,diciembre de 2026
+Málaga (España),Bailén - Miraflores,alquiler,42,1200,17.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-malaga-espana,diciembre de 2026
+Málaga (España),Cruz de Humilladero,alquiler,64,1275,17.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-malaga-espana,diciembre de 2026
+Málaga (España),Carretera de Cádiz,alquiler,76,1465,20.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-malaga-espana,diciembre de 2026
+Málaga (España),Centro,alquiler,222,1500,24.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-malaga-espana,diciembre de 2026
+Málaga (España),Teatinos - Universidad,alquiler,39,1500,14.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-malaga-espana,diciembre de 2026
+Málaga (España),Martiricos - La Roca,alquiler,31,1890,,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-malaga-espana,diciembre de 2026
+Málaga (España),Este,alquiler,52,2250,21.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-malaga-espana,diciembre de 2026
+Marbella (España),Marbella Centro,alquiler,91,2550,21.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-marbella-espana,diciembre de 2026
+Marbella (España),Elviria - Cabopino,alquiler,75,2550,18.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-marbella-espana,diciembre de 2026
+Marbella (España),Nueva Andalucía,alquiler,382,3100,23.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-marbella-espana,diciembre de 2026
+Marbella (España),San Pedro de Alcántara,alquiler,88,3100,23.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-marbella-espana,diciembre de 2026
+Marbella (España),Las Chapas - El Rosario,alquiler,58,3500,19.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-marbella-espana,diciembre de 2026
+Marbella (España),Río Real - Los Monteros,alquiler,77,3700,21.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-marbella-espana,diciembre de 2026
+Marbella (España),Milla de Oro,alquiler,164,6500,25.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-marbella-espana,diciembre de 2026
+Sevilla (España),Este - Alcosa- Torreblanca,alquiler,53,750,15.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sevilla-espana,diciembre de 2026
+Sevilla (España),Triana,alquiler,61,960,15.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sevilla-espana,diciembre de 2026
+Sevilla (España),Macarena,alquiler,50,1000,13.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sevilla-espana,diciembre de 2026
+Sevilla (España),San Pablo - Santa Justa,alquiler,31,1100,13.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sevilla-espana,diciembre de 2026
+Sevilla (España),Sur,alquiler,60,1140,15.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sevilla-espana,diciembre de 2026
+Sevilla (España),Casco Antiguo,alquiler,173,1200,17.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sevilla-espana,diciembre de 2026
+Sevilla (España),Bellavista - La Palmera,alquiler,42,1200,12.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sevilla-espana,diciembre de 2026
+Sevilla (España),Nervión,alquiler,59,1300,14.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-sevilla-espana,diciembre de 2026
+Torrevieja (España),Playa del Cura,alquiler,86,850,13.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-torrevieja-espana,diciembre de 2026
+Torrevieja (España),Nueva Torrevieja - Aguas Nuevas,alquiler,37,850,12.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-torrevieja-espana,diciembre de 2026
+Torrevieja (España),La Mata,alquiler,52,850,12.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-torrevieja-espana,diciembre de 2026
+Torrevieja (España),Centro,alquiler,44,860,13.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-torrevieja-espana,diciembre de 2026
+Torrevieja (España),Playa de los Locos,alquiler,45,950,13.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-torrevieja-espana,diciembre de 2026
+Torrevieja (España),"Playa del Acequión, Náufragos y Rocío del Mar",alquiler,62,990,15.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-torrevieja-espana,diciembre de 2026
+Torrevieja (España),Zona Carrefour - Urbanizaciones,alquiler,44,1300,14.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-torrevieja-espana,diciembre de 2026
+Valencia (España),Benicalap,alquiler,101,1100,22.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Rascanya,alquiler,50,1325,17.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),L'Olivereta,alquiler,61,1400,21.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Pobles del Sud,alquiler,73,1400,15.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Benimaclet,alquiler,49,1400,21.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),La Saïdia,alquiler,77,1420,19.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Algirós,alquiler,90,1450,17.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Poblats Marítims,alquiler,398,1475,20.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Jesús,alquiler,65,1500,19.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Patraix,alquiler,70,1523,15.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Campanar,alquiler,59,1575,23.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Quatre Carreres,alquiler,164,1600,21.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Camins al Grau,alquiler,188,1600,21.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Ciutat Vella,alquiler,404,1700,24.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),El Pla del Real,alquiler,80,1700,18.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),Extramurs,alquiler,167,1700,20.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026
+Valencia (España),L'Eixample,alquiler,220,1995,23.0,EUR,España,https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-alquiler-valencia-espana,diciembre de 2026

@@ -1,0 +1,36 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Albacete (España),alquiler,60,5,0,6,83.33,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-albacete-espana,diciembre de 2026
+Alicante / Alacant (España),alquiler,190,4,1,7,84.21,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-alicante-alacant-espana,diciembre de 2026
+Almería (España),alquiler,54,4,1,6,83.33,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-almeria-espana,diciembre de 2026
+Badajoz (España),alquiler,83,6,1,9,63.86,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-badajoz-espana,diciembre de 2026
+Barcelona (España),alquiler,562,2,0,6,85.59,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-barcelona-espana,diciembre de 2026
+Bilbao (España),alquiler,92,2,0,5,91.3,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-bilbao-espana,diciembre de 2026
+Cáceres (España),alquiler,113,5,1,7,84.96,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-caceres-espana,diciembre de 2026
+Castellón de la Plana / Castelló de la Plana (España),alquiler,54,5,0,7,83.33,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-castellon-de-la-plana-castello-de-la-plana-espana,diciembre de 2026
+Córdoba (España),alquiler,152,4,1,6,83.55,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-cordoba-espana,diciembre de 2026
+El Campello (España),alquiler,59,5,2,9,67.8,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-el-campello-espana,diciembre de 2026
+Elche / Elx (España),alquiler,81,4,1,6,88.89,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-elche-elx-espana,diciembre de 2026
+España,alquiler,11136,3,0,6,86.4,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-espana,diciembre de 2026
+Fuengirola (España),alquiler,51,5,2,7,78.43,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-fuengirola-espana,diciembre de 2026
+Gijón (España),alquiler,75,5,1,7,85.33,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-gijon-espana,diciembre de 2026
+Granada (España),alquiler,216,2,1,6,93.98,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-granada-espana,diciembre de 2026
+Jaén (España),alquiler,56,5,1,5,85.71,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-jaen-espana,diciembre de 2026
+Las Palmas de Gran Canaria (España),alquiler,68,2,0,5,92.65,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-las-palmas-de-gran-canaria-espana,diciembre de 2026
+Madrid (España),alquiler,1444,2,0,6,88.37,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-madrid-espana,diciembre de 2026
+Málaga (España),alquiler,231,5,1,7,88.31,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-malaga-espana,diciembre de 2026
+Marbella (España),alquiler,71,5,2,7,90.14,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-marbella-espana,diciembre de 2026
+Murcia (España),alquiler,176,5,1,7,80.11,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-murcia-espana,diciembre de 2026
+Ourense (España),alquiler,89,2,1,7,82.02,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-ourense-espana,diciembre de 2026
+Oviedo (España),alquiler,79,2,0,6,86.08,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-oviedo-espana,diciembre de 2026
+Palma de Mallorca (España),alquiler,100,3,1,7,81.0,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-palma-de-mallorca-espana,diciembre de 2026
+Salamanca (España),alquiler,101,3,1,6,90.1,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-salamanca-espana,diciembre de 2026
+San Bartolomé de Tirajana (España),alquiler,62,2,0,7,77.42,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-san-bartolome-de-tirajana-espana,diciembre de 2026
+Santander (España),alquiler,110,4,2,6,90.0,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-santander-espana,diciembre de 2026
+Santiago de Compostela (España),alquiler,95,5,1,6,84.21,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-santiago-de-compostela-espana,diciembre de 2026
+Sevilla (España),alquiler,187,5,1,7,88.24,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-sevilla-espana,diciembre de 2026
+Torremolinos (España),alquiler,56,6,2,7,89.29,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-torremolinos-espana,diciembre de 2026
+Torrevieja (España),alquiler,64,5,1,7,78.13,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-torrevieja-espana,diciembre de 2026
+Valencia (España),alquiler,621,3,0,6,85.67,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-valencia-espana,diciembre de 2026
+Valladolid (España),alquiler,66,6,1,7,83.33,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-valladolid-espana,diciembre de 2026
+Vigo (España),alquiler,83,5,1,6,92.77,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-vigo-espana,diciembre de 2026
+Zaragoza (España),alquiler,123,2,0,6,89.43,100,España,https://www.aptologia.com/estudios/tiempo-publicado-alquiler-zaragoza-espana,diciembre de 2026

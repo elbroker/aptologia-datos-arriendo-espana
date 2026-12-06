@@ -1,0 +1,5 @@
+lugar,operacion,grupo,n,mediana_local,moneda,pais,estudio_url,periodo
+España,alquiler,dueno_directo,779,1210,EUR,España,https://www.aptologia.com/estudios/dueno-directo-vs-inmobiliaria-alquiler-espana,diciembre de 2026
+España,alquiler,resto,39195,1300,EUR,España,https://www.aptologia.com/estudios/dueno-directo-vs-inmobiliaria-alquiler-espana,diciembre de 2026
+Madrid (España),alquiler,dueno_directo,325,1210,EUR,España,https://www.aptologia.com/estudios/dueno-directo-vs-inmobiliaria-alquiler-madrid-espana,diciembre de 2026
+Madrid (España),alquiler,resto,6475,1920,EUR,España,https://www.aptologia.com/estudios/dueno-directo-vs-inmobiliaria-alquiler-madrid-espana,diciembre de 2026
